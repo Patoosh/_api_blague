@@ -1,0 +1,6 @@
+services:
+  app_blague:
+    build: 
+      context: ./app/
+    ports:
+        - "5000:5000"
